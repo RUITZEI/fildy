@@ -15,6 +15,8 @@ Buenos Aires, with 8 paddocks, about 450 head per category, and rain for the las
 
 ![screenshot](images/fildy_screenshots.png)
 
+https://github.com/user-attachments/assets/38ef37f7-01ee-4097-9090-8a3d61353133
+
 ## Tech stack
 
 | Area | Choice |
